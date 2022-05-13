@@ -5,7 +5,7 @@
 
 2. 线性结构
     * [顺序表]()
-    * [链表]()
+    * [链表](https://github.com/yudonghai789/Leetcode_C/wiki/%E9%93%BE%E8%A1%A8)
 
 
 3. 树形结构
