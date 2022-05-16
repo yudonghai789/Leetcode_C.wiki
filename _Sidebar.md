@@ -14,7 +14,7 @@
 
 
 3. 树形结构
-    * [二叉树]()
+    * [二叉树](https://github.com/yudonghai789/Leetcode_C/wiki/%E4%BA%8C%E5%8F%89%E6%A0%91)
     * [堆]()
 
     * [多叉树]()
