@@ -9,7 +9,7 @@
 
    
 ## 图形结构上的DFS
-   * 二维矩阵上的DFS(路径问题)
+   * 二维矩阵上的DFS(覆盖问题)
      |   |     |         |        | 
      | ----   | --------------- | --------------------- |------------------------ |
      |        | [130. 被围绕的区域](https://leetcode.cn/problems/surrounded-regions/) |     |     |
@@ -17,6 +17,6 @@
      |        | [695. 岛屿的最大面积](https://leetcode.cn/problems/max-area-of-island/) |   |    |
      |        | [827. 最大人工岛](https://leetcode.cn/problems/making-a-large-island/)  |                              |    |
      |        |    |    |     | 
-       
+   * 二维矩阵上的DFS(路径问题)   
        
   
