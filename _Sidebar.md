@@ -25,7 +25,7 @@
 
 # 算法
    * [排序]()
-   * [二分]()
+   * [二分](https://github.com/yudonghai789/Leetcode_C/wiki/%E4%BA%8C%E5%88%86)
    * [滑动窗口]()
    * [双指针]()
    * [回溯算法]()
